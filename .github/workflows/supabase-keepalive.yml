@@ -2,7 +2,7 @@ name: Supabase keep-alive
 
 on:
   schedule:
-    - cron: '0 8 */3 * *'  # every 3 days at 8am UTC
+    - cron: '0 8 * * *'  # every day at 8am UTC
   workflow_dispatch:         # manual trigger from GitHub UI
 
 jobs:
